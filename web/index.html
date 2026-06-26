@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Profile Form</title>
+    <meta charset ="UTF-8">
+    <meta name ="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="container">
+        <img src="images/LogoUiTM.png" alt="Profile Image" class="profile-img">
+        <h1>Student Profile</h1>
+        <p class="subtitle">Enter your personal details below</p>
+        
+        <form action="ProfileServlet" method="post">
+            
+            <label>Name:</label>
+            <input type="text" name="name" placeholder="Enter your name" required>
+            
+            <label>Student ID:</label>
+            <input type="text" name="studentId" placeholder="Enter your student ID" required>
+            
+            <label>Program:</label>
+            <select name="program" required>
+                <option value="">-- Select Program --</option>
+                <option value="Information Technology">Information Technology</option>
+                <option value="Computer Science">Computer Science</option>
+                <option value="Software Engineering">Software Engineering</option>
+                <option value="Multimedia Management">Multimedia Management</option>
+            </select>
+                
+            <label>Email:</label>
+            <input type="email" name="email" placeholder="Enter your email" required>
+
+            <label>Hobbies:</label>
+            <div class="hobbies">
+                <input type="checkbox" name="hobbies" value="Reading"> Reading<br>
+                <input type="checkbox" name="hobbies" value="Gaming"> Gaming<br>
+                <input type="checkbox" name="hobbies" value="Sports"> Sports<br>
+                <input type="checkbox" name="hobbies" value="Music"> Music<br>
+                <input type="checkbox" name="hobbies" value="Coding"> Coding<br>
+            </div>
+            
+            <label>Short Self-Introduction:</label>
+            <textarea name="intro" rows="5" placeholder="Write a short introduction about yourself" required></textarea>
+            
+            <button type="submit">Submit Profile</button>
+            
+            <br><br>
+                <a href="ProfileServlet">View All Profiles</a>
+            
+            
+        </form>
+    </div>
+</body>
+</html>
